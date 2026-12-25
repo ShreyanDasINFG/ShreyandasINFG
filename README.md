@@ -34,8 +34,8 @@ I build free tools that replace paid ones. Everything has to be usable from an A
 ---
 
 <div align="center">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShreyandasINFG&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" />
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyandasINFG&layout=compact&hide_border=true&theme=github_dark&count_private=true" />
+  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShreyandasINFG&show_icons=true&hide_border=true&theme=github_dark" />
+  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyandasINFG&layout=compact&hide_border=true&theme=github_dark" />
 </div>
 
 <div align="center">
