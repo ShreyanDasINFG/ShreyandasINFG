@@ -11,23 +11,21 @@
   <img alt="Termux" src="https://img.shields.io/badge/Termux-0b1220?style=flat-square&logo=gnometerminal&logoColor=4EAA25" />
 </p>
 
-I build free tools that replace paid ones. Everything has to be usable from an Android phone, because that is the only machine I have — so it either runs in a browser, or it runs on the phone itself.
+I build free tools that replace paid ones. Everything has to work from an Android phone, because that's the only machine I have — so it either runs in a browser, or it runs on the phone itself.
 
----
+### What I'm building
 
-### 🔨 Building now
+**LLM-Fusion** — one endpoint in front of the free tiers of 60+ AI providers. You point your app at it, it picks a provider, and when one runs out of quota it moves to the next one. A dashboard shows what each has left.
 
-**LLM-Fusion** — one OpenAI-compatible endpoint in front of the free tiers of 60+ AI providers. It routes each request, falls back when a quota runs out, keeps score of what every provider has left, and serves its own dashboard. No paid tier, and no signup needed to start.
+**TrueWave** — a music player that lives in a browser tab. Plays your own files with tags and artwork, searches YouTube using YouTube's own player, and does the queue, playlists and scrolling lyrics.
 
-**TrueWave** — a music player that lives in a browser tab. Your own files with real tags and artwork, YouTube search through YouTube's own player, a queue, playlists, and synced lyrics that scroll with the song.
+**ccgc** — a GUI for the Claude Code CLI, so you're not stuck in a terminal. Chat, file tree, editor, diffs and permissions in one window.
 
-**ccgc** — a desktop GUI for the Claude Code CLI. Chat, file tree, editor, terminal, diffs and permissions in one window instead of a terminal.
-
-### 📦 Public work
+### Other repos
 
 | Repo | What it is |
 | --- | --- |
-| **[PipoGPT](https://github.com/ShreyandasINFG/PipoGPT)** | A chat app in plain JavaScript — login, saved conversations, and a serverless API route, no framework. |
+| **[PipoGPT](https://github.com/ShreyandasINFG/PipoGPT)** | A chat app in plain JavaScript. Login, saved conversations, a serverless API route — no framework. |
 | **[Shadowstream](https://github.com/ShreyandasINFG/Shadowstream)** | A music app front end with Firebase sign-in. |
 | **[Ai](https://github.com/ShreyandasINFG/Ai)** | A dark-mode AI chat interface written from scratch in HTML and CSS. |
 
@@ -39,5 +37,5 @@ I build free tools that replace paid ones. Everything has to be usable from an A
 </div>
 
 <div align="center">
-  <sub>Everything here is free to use. That is the point.</sub>
+  <sub>Everything here is free to use. That's the point.</sub>
 </div>
