@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Shreyan Das" width="100%" />
+  <img src="assets/terminal-header.png" alt="Shreyan Das" width="100%" />
 </div>
 
 <p align="center">
