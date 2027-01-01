@@ -40,10 +40,5 @@ A from-scratch Windows music player in Kotlin with Compose Desktop, porting the 
 ---
 
 <div align="center">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShreyandasINFG&show_icons=true&hide_border=true&theme=github_dark" />
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyandasINFG&layout=compact&hide_border=true&theme=github_dark" />
-</div>
-
-<div align="center">
   <sub>Everything here is free to use. That's the point.</sub>
 </div>
